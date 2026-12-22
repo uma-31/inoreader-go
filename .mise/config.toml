@@ -13,4 +13,4 @@ _.file = ".env"
 
 [tools]
 golangci-lint = "2.16.0"
-vacuum = "0.43.0"
+vacuum = "0.43.2"
